@@ -6,7 +6,7 @@
 ### 👨‍💻 A little about me
 
 - 🎓 MS in Computer Science at **Arizona State University** (Jan 2026 – Dec 2027).
-- 🧪 Student Developer at **ASU MCH-iLab**, working on **PAIR-Mom**, a maternal health research app. I split a 4,799-line React `App.tsx` into shared components with no UI or behavior change, co-built the V1 rebuild in SvelteKit, and mapped out the V1 and MVP backend architecture.
+- 🧪 Student Developer at **ASU MCH-iLab**, working on **PAIR-Mom**, a maternal health research app.
 - 💼 Before ASU I spent about 3 years as a Software Engineer at **Tata AIA** and **BYJU'S**: event pipelines on AWS and Kafka (500,000+ events a day), keeping MongoDB and PostgreSQL in sync without dual-write drift, and workflow engines that recover from failures without corrupting state.
 - 🧠 **Current focus:** distributed systems, event-driven backends, and LLM agents that check their own work: schema-validated tool calls, preflight checks, rollback, and verification before anything irreversible runs.
 - 💬 **Ask me about:** concurrency control, idempotent consumers, rate limiting, and putting guardrails on LLM tool use.
